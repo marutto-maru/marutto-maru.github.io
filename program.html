@@ -2,91 +2,559 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
+<title>まるっと。妊活伴走サポート</title>
+<meta name="claude:search" content="まるっと。保健室の3ヶ月プログラム「まるっと。妊活伴走サポート」の案内ページ。看護師のしおんと、からだケアとFPのわこが、治療・からだ・お金を全8回の定期面談とLINEで一緒に整えます。料金は99,000円（税込）。Zoomの個別説明会は無料で、公式LINEから申し込めます。">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>3ヶ月 まるっと。妊活伴走プログラム（準備中）｜まるっと。</title>
-<meta name="description" content="治療・こころ・からだ・お金をまるっと整え、わたしたちらしい妊活のカタチを一緒に見つけていく3ヶ月の伴走プログラム。">
+<meta name="description" content="看護師のしおんと、からだケアとFPのわこが、治療・からだ・お金をまるっと一緒に整える3ヶ月。まずは無料のZoom個別説明会へ。">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;700&family=Zen+Old+Mincho:wght@700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
 <style>
-.pillar{display:flex;gap:14px;align-items:flex-start;padding:16px 0;border-bottom:1px dashed var(--line)}
-.pillar:last-child{border-bottom:0}
-.pillar .n{flex:0 0 34px;height:34px;border-radius:50%;background:var(--blush);color:var(--rose-d);font-family:"Zen Old Mincho",serif;font-weight:700;display:flex;align-items:center;justify-content:center}
-.pillar p{font-size:14px;color:var(--ink2);margin-top:2px}
-.prep{text-align:center;padding:24px 20px}
-.prep .mincho{font-size:17px;margin:10px 0 6px}
-.meta{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:14px;margin:14px 0 18px}
-.meta dt{color:var(--rose-d);font-weight:700}
-.steps{counter-reset:s;list-style:none;margin:6px 0 18px}
-.steps li{counter-increment:s;position:relative;padding-left:34px;margin:10px 0;font-size:14px}
-.steps li::before{content:counter(s);position:absolute;left:0;top:1px;width:24px;height:24px;border-radius:50%;background:var(--rose);color:#fff;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center}
+:root{
+  --bg:#FFF8F4;--blush:#FAE8E5;--line:#E3C9CB;--rose:#C27C86;--rose-d:#9E5560;
+  --sage:#EEF4EA;--sage-l:#CFDFC7;--sage-d:#55704B;--ink:#5B4A4A;--ink2:#7A6562;--paper:#FFFDFB;
+  --shion:#4E7FB3;--wako:#2F7A68;
+  --min:"Zen Old Mincho","Hiragino Mincho ProN","Yu Mincho",serif;
+  --maru:"Zen Maru Gothic","Hiragino Maru Gothic ProN","Hiragino Sans",sans-serif;
+  --gut:clamp(20px,5vw,48px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:20px}
+body{color-scheme:light;background:var(--bg);color:var(--ink);font-family:var(--maru);font-size:16px;line-height:1.9;line-break:strict;overflow-wrap:anywhere}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--rose-d);text-underline-offset:.25em}
+:focus-visible{outline:3px solid var(--rose-d);outline-offset:3px;border-radius:6px}
+h1,h2,.min{font-family:var(--min);font-weight:700;letter-spacing:.03em}
+h2{font-size:clamp(26px,3.6vw,38px);line-height:1.5;text-wrap:balance;word-break:auto-phrase}
+h3{font-size:18px;line-height:1.6}
+.nb{display:inline-block}
+.wrap{max-width:1080px;margin:0 auto;padding-inline:var(--gut)}
+.narrow{max-width:760px}
+section{padding-block:clamp(56px,8vw,96px)}
+.intro{max-width:36em;margin-top:14px;color:var(--ink2)}
+.small{font-size:14px;color:var(--ink2);line-height:1.8}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:12px 30px;border-radius:99px;background:var(--rose-d);color:#fff;font-weight:700;font-size:17px;letter-spacing:.04em;text-decoration:none;text-align:center;line-height:1.4;transition:background .2s}
+.btn:hover{background:#864650}
+.textlink{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+
+/* はじまり */
+.hero{padding:0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:24px}
+[hidden]{display:none!important}
+.brand{font-family:var(--min);font-size:18px;color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.hero .copy{padding-block:28px 56px}
+h1{font-size:clamp(33px,4.7vw,54px);line-height:1.42;margin-top:clamp(12px,4vw,48px)}
+.hero .lead{margin-top:20px;font-size:17px;max-width:29em}
+.hero .act{margin-top:28px;display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center}
+.hero .note{margin-top:10px}
+.hero img{width:100%;-webkit-mask-image:linear-gradient(#000 84%,transparent),linear-gradient(90deg,transparent,#000 12% 90%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(#000 84%,transparent),linear-gradient(90deg,transparent,#000 12% 90%,transparent);mask-composite:intersect}
+
+/* こんな日 */
+.days{background:var(--paper)}
+.voices{list-style:none;margin-top:36px;display:flex;flex-wrap:wrap;gap:14px 16px}
+.voices li{background:var(--blush);border-radius:26px;padding:14px 24px;font-size:17px;line-height:1.7}
+.voices li:nth-child(even){background:var(--sage)}
+.answer{margin-top:44px;display:grid;grid-template-columns:130px 1fr;gap:28px;align-items:center;max-width:760px}
+.answer p+p{margin-top:10px}
+.answer .min{word-break:auto-phrase;font-size:clamp(19px,2.4vw,25px);line-height:1.65}
+
+/* 3つ */
+.three{margin-top:40px;border-top:1px solid var(--line)}
+.three>div{display:grid;grid-template-columns:13em 1fr 17em;gap:8px 32px;padding:30px 0;border-bottom:1px solid var(--line);align-items:start}
+.three h3{font-family:var(--min);font-size:23px}
+.three .who{font-size:14px;color:var(--ink2)}
+.keep{background:var(--blush);border-radius:16px;padding:14px 18px;font-size:15px;line-height:1.7}
+.keep b{display:block;font-size:17px;color:var(--rose-d)}
+
+/* 流れ */
+.flow{background:var(--paper)}
+.before{margin-top:32px;border:1.5px dashed var(--line);border-radius:18px;padding:16px 22px}
+.months{margin-top:20px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:start}
+.month{background:var(--bg);border:1px solid var(--line);border-radius:22px;padding:24px 22px 10px}
+.month header{border-bottom:1px solid var(--line);padding-bottom:16px}
+.month header p:first-child{font-weight:700;color:var(--rose-d)}
+.month h3{font-family:var(--min);font-size:30px;line-height:1.4}
+.ses{list-style:none}
+.ses li{padding:16px 0;border-bottom:1px dashed var(--line)}
+.ses li:last-child{border-bottom:0}
+.ses .t{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;font-size:14px;color:var(--ink2)}
+.ses .n{font-weight:700;font-size:17px;color:var(--ink);line-height:1.6}
+.ses p.d{font-size:15px;line-height:1.75}
+.p{font-weight:700}.p.s{color:var(--shion)}.p.w{color:var(--wako)}
+.after{margin-top:22px}
+
+/* あいだ */
+.between{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,64px);align-items:start}
+.between .pic{border-radius:22px;aspect-ratio:16/9;object-fit:cover;object-position:42% 50%;width:100%;margin-top:28px}
+dl.plain dt{font-weight:700;font-size:18px}
+dl.plain dd{margin:4px 0 0;padding-bottom:22px;color:var(--ink)}
+dl.plain dd:not(:last-child){border-bottom:1px dashed var(--line);margin-bottom:20px}
+.pace{background:var(--sage);border:1px solid var(--sage-l);border-radius:22px;padding:28px clamp(20px,4vw,40px);margin-top:48px;display:grid;grid-template-columns:1fr 1fr;gap:12px 48px}
+.pace ul{list-style:none}
+.tick li{position:relative;padding:5px 0 5px 30px}
+.tick li::before{content:"";position:absolute;left:2px;top:.78em;width:15px;height:15px;border:2.5px solid var(--rose);border-radius:50%}
+.pace .tick li::before{border-color:var(--sage-d)}
+
+/* お金 */
+.money{background:var(--paper)}
+.mcol{margin-top:36px;display:grid;grid-template-columns:repeat(3,1fr);gap:28px 36px}
+.mcol h3{padding-bottom:10px;border-bottom:2px solid var(--line);margin-bottom:8px}
+.either{margin-top:40px;display:grid;grid-template-columns:1fr 1fr;border-radius:22px;overflow:hidden}
+.either>div{padding:26px clamp(20px,3vw,34px)}
+.either>div:first-child{background:var(--blush)}.either>div:last-child{background:var(--sage)}
+.either h3{font-family:var(--min);font-size:21px;margin-bottom:6px}
+.either+p{margin-top:16px}
+
+/* 2人 */
+.people{margin-top:40px;display:grid;grid-template-columns:1fr 1fr;gap:28px 56px}
+.person{display:grid;grid-template-columns:88px 1fr;gap:20px;align-items:start}
+.person img{width:88px;height:88px}
+.person h3{font-family:var(--min);font-size:25px;line-height:1.4}
+.person .r{font-weight:700;font-size:15px}
+
+/* 料金 */
+.price{background:var(--blush)}
+.price .wrap{display:grid;grid-template-columns:1fr 1fr;gap:28px 64px;align-items:center}
+.yen{font-family:var(--min);font-size:clamp(46px,7vw,72px);line-height:1.2;margin-top:18px;font-variant-numeric:lining-nums}
+.yen small{font-size:.34em;letter-spacing:.04em}
+.price .in{background:var(--paper);border-radius:22px;padding:24px 28px}
+
+/* 説明会 */
+.join .top{display:grid;grid-template-columns:1fr 300px;gap:24px 48px;align-items:end}
+.join .duo{width:300px;justify-self:end}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:26px;padding:clamp(24px,4vw,44px);display:grid;grid-template-columns:1.25fr 1fr;gap:32px 56px}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:6px 20px}
+.facts dt{font-weight:700;color:var(--rose-d)}
+.steps{margin-top:20px;padding-left:1.4em}
+.steps li{padding:6px 0 6px 4px}.steps li::marker{font-weight:700;color:var(--rose-d)}
+.go{background:var(--blush);border-radius:20px;padding:26px 22px;text-align:center}
+.go .btn{width:100%;padding-inline:14px}
+.go .qr{width:136px;margin:18px auto 6px;border-radius:10px}
+.copy-row{margin-top:14px;display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap}
+.copybtn{font:inherit;font-size:15px;font-weight:700;color:var(--rose-d);background:#fff;border:1.5px solid var(--rose);border-radius:99px;min-height:44px;padding:4px 20px;cursor:pointer}
+
+/* 質問 */
+.faq{background:var(--paper)}
+details{border-bottom:1px solid var(--line)}
+.faq .list{margin-top:28px;border-top:1px solid var(--line)}
+summary{cursor:pointer;font-weight:700;font-size:17px;padding:18px 40px 18px 4px;position:relative;list-style:none;line-height:1.7}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:10px;top:50%;width:10px;height:10px;border:solid var(--rose);border-width:0 2.5px 2.5px 0;transform:translateY(-70%) rotate(45deg);transition:transform .2s}
+details[open] summary::after{transform:translateY(-30%) rotate(225deg)}
+details p{padding:0 4px 20px}
+
+.last{text-align:center}
+.last img{width:170px;margin:0 auto 18px}
+.last .btn{margin-top:26px}
+.last .intro{margin-inline:auto}
+footer{border-top:1px solid var(--line);padding:32px 0 120px}
+footer ul{list-style:none;display:flex;flex-wrap:wrap;gap:0 24px;margin-bottom:12px}
+footer li a{display:inline-flex;align-items:center;min-height:44px}
+
+.bar{position:fixed;inset:auto 0 0;background:rgba(255,253,251,.96);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom));display:none;z-index:5}
+@media (max-width:400px){.cta .btn{font-size:17.5px;gap:7px}.bar .btn{font-size:17px!important}}
+.btn{white-space:nowrap}
+.bar .btn{width:100%;min-height:52px}
+
+@media (max-width:860px){
+  .hero .wrap{grid-template-columns:1fr;gap:0}
+  .hero .wrap{display:flex;flex-direction:column-reverse;align-items:stretch;position:relative}
+  .hero .copy{padding-block:0 48px}
+  .hero .brand{position:absolute;top:10px;left:var(--gut);z-index:1}
+  h1{margin-top:8px}
+  .hero .lead{margin-top:14px;font-size:16px;line-height:1.8}
+  .hero .act{margin-top:20px}
+  .hero img{width:min(100%,520px);margin:0 auto;aspect-ratio:1/.86;object-fit:cover;object-position:50% 0}
+  .three>div{grid-template-columns:1fr}
+  .months,.mcol,.between,.people,.price .wrap,.panel,.pace{grid-template-columns:1fr}
+  .join .top{grid-template-columns:1fr}.join .duo{justify-self:center;width:240px;margin-bottom:-24px}
+  .panel{padding-top:32px}
+  .go .qr,.qrnote{display:none}
+  .bar.on{display:block}
+}
+@media (max-width:620px){
+  .either{grid-template-columns:1fr}
+  .hero .act .btn{width:100%}
+  .answer{grid-template-columns:84px 1fr;gap:16px}
+  .voices li{font-size:16px;padding:12px 20px}
+  .person{grid-template-columns:72px 1fr;gap:16px}.person img{width:72px;height:72px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+.hero .brand{display:flex}
+.cta-lead,.cta .small,.intro,.bub,.story h3,.why .min{word-break:auto-phrase}
+/* 申し込みボタン */
+.cta{margin-top:48px;text-align:center}
+.cta-lead{font-weight:700;font-size:17px;margin-bottom:10px}
+.cta .small{margin-top:10px}
+.cta.left{text-align:left;margin-top:26px}
+.btn{gap:10px;min-height:64px;font-size:19px;padding:12px 34px;box-shadow:0 5px 0 #74393F}
+.btn:hover{transform:translateY(2px);box-shadow:0 3px 0 #74393F}
+.btn:active{transform:translateY(5px);box-shadow:none}
+.btn svg{flex:none}
+.for{display:inline-block;background:var(--blush);color:var(--rose-d);font-weight:700;border-radius:99px;padding:5px 18px;font-size:16px;margin-top:clamp(8px,3vw,36px)}
+.hero h1{font-size:clamp(31px,4.3vw,50px);margin-top:14px}
+.hero .lead b{background:linear-gradient(transparent 62%,#F6DCD8 62%)}
+.strip{background:var(--paper);border-block:1px solid var(--line)}
+.strip ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);max-width:1080px;margin:0 auto;padding-inline:var(--gut)}
+.strip li{padding:18px 12px;text-align:center;font-size:14px;line-height:1.6;color:var(--ink2)}
+.strip li+li{border-left:1px solid var(--line)}
+.strip b{display:block;font-size:18px;color:var(--ink)}
+
+/* いまのあなた */
+.pick{margin-top:32px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.pick button{font:inherit;font-weight:700;font-size:17px;line-height:1.6;color:var(--ink);background:var(--paper);border:2px solid var(--line);border-radius:18px;padding:16px 14px;min-height:64px;cursor:pointer}
+.pick button[aria-pressed=true]{background:var(--rose-d);border-color:var(--rose-d);color:#fff}
+.sit{margin-top:18px;background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:clamp(22px,4vw,40px);display:grid;grid-template-columns:1fr 1fr;gap:20px 48px}
+.sit>h3{grid-column:1/-1;font-family:var(--min);font-size:23px}
+.sit h4{font-size:16px;color:var(--rose-d);margin-bottom:6px}
+.say{list-style:none}
+.say li{background:var(--blush);border-radius:4px 20px 20px 20px;padding:11px 18px;margin-bottom:10px;line-height:1.7}
+.js .sit:not(.on){display:none}
+.sit .tick{list-style:none}
+
+.why{background:var(--paper)}
+.why .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:32px 64px;align-items:center}
+.why p+p{margin-top:14px}
+.diff{display:grid;gap:14px}
+.diff>div{border-radius:20px;padding:20px 24px;background:#F3EFEC}
+.diff .ours{background:var(--sage)}
+.diff h3{margin-bottom:4px}.diff ul{list-style:none}.ours li{font-weight:700}
+
+.ba{margin-top:36px;display:grid;grid-template-columns:1fr 1fr;border-radius:24px;overflow:hidden;border:1px solid var(--line)}
+.ba h3{font-family:var(--min);font-size:22px;margin-bottom:8px}
+.ba>div{padding:28px clamp(20px,3.5vw,40px)}
+.ba .now{background:#F3EFEC}.ba .then{background:var(--sage)}
+.ba ul{list-style:none}.ba li{padding:10px 0;border-top:1px solid rgba(91,74,74,.14);line-height:1.7}
+.then li{font-weight:700}
+
+.real{display:grid;grid-template-columns:.8fr 1.2fr;gap:28px 40px;margin-top:36px;align-items:start}
+.real figure{margin:0}
+.real img{border:1px solid var(--line);border-radius:14px;box-shadow:0 10px 30px rgba(91,74,74,.12);width:100%}
+.real figcaption{margin-top:14px}.real figcaption b{display:block;font-size:18px}
+.real .second{display:grid;gap:28px}
+
+.month details{border:0}
+.month summary{font-size:16px;padding:14px 34px 14px 0;color:var(--rose-d)}
+.month .gist{padding:14px 0 4px}
+.month details .ses p{padding:0}
+.story{margin-top:44px;background:var(--blush);border-radius:24px;padding:clamp(24px,4vw,44px)}
+.story h3{font-family:var(--min);font-size:23px;margin-bottom:10px}
+.story p{max-width:44em}.story p+p{margin-top:12px}
+
+.fit{margin-top:36px;display:grid;grid-template-columns:1fr 1fr;gap:24px 48px}
+.fit h3{padding-bottom:10px;border-bottom:2px solid var(--line);margin-bottom:8px}
+.fit ul{list-style:none}
+.dash li{position:relative;padding:5px 0 5px 30px}
+.dash li::before{content:"";position:absolute;left:3px;top:1.25em;width:14px;height:2.5px;background:var(--ink2)}
+
+.hour{list-style:none;margin-top:12px}
+.hour li{padding:12px 0;border-bottom:1px dashed var(--line);line-height:1.7}
+.hour b{display:block}
+.chat{background:var(--sage);border-radius:22px;padding:22px 18px}
+.chat p.cap{text-align:center;font-size:14px;color:var(--sage-d);margin-bottom:12px}
+.bub{max-width:84%;border-radius:18px;padding:10px 16px;margin:10px 0;line-height:1.65;font-size:15px;background:#fff;width:fit-content}
+.bub.me{margin-left:auto;background:#CFE8C0}
+.worry{margin-top:26px;background:var(--blush);border-radius:18px;padding:18px 22px}
+.join .cta{margin-top:32px}
+.pcqr{display:flex;gap:18px;align-items:center;justify-content:center;margin-top:22px;text-align:left}
+.pcqr img{width:112px;border-radius:8px}
+.bar{text-align:center}.bar p{font-size:13px;line-height:1.4;margin-bottom:6px;font-weight:700}
+.bar .btn{min-height:54px;font-size:18px}
+@media (max-width:860px){
+  .strip ul{grid-template-columns:1fr 1fr}.strip li:nth-child(3){border-left:0}.strip li:nth-child(n+3){border-top:1px solid var(--line)}
+  .hero .for{margin-top:0}.hero h1{margin-top:10px}
+  .hero img{aspect-ratio:1/.74}
+  .why .wrap,.real,.fit,.sit{grid-template-columns:1fr}
+  .cta.left{text-align:center}.cta .btn{width:100%;max-width:440px;padding-inline:12px}
+  .pcqr{display:none}
+  .real .first{max-width:340px}
+}
+@media (max-width:620px){
+  .pick{grid-template-columns:1fr;gap:10px}.pick button{min-height:54px;padding:10px 14px}
+  .ba{grid-template-columns:1fr}.strip li{padding:14px 6px}.strip b{font-size:16px}
+}
 </style>
 </head>
 <body>
-<div class="top"><div class="blob" style="width:260px;height:260px;right:-90px;top:-110px"></div>
-<div class="wrap"><a class="brand" href="./"><b>まるっと。</b><span>FERTILITY LIFE GUIDE</span></a></div></div>
-
-<main class="wrap">
-  <div class="hero">
-    <span class="badge fill">ただいま準備中</span>
-    <span class="eyebrow" style="margin-top:16px">3 MONTHS PROGRAM</span>
-    <h1>3ヶ月 まるっと。<br>妊活伴走プログラム</h1>
-    <p class="lead">治療・こころ・からだ・お金をまるっと整えて、「わたしたちらしい妊活のカタチ」を一緒に見つけていく3ヶ月です。</p>
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div class="copy">
+      <p class="brand">まるっと。保健室</p>
+      <p class="for">妊活中・不妊治療中のあなたへ</p>
+      <h1><span class="nb">治療のことも、</span><span class="nb">お金のことも、</span><br><span class="nb">もう、ひとりで</span><span class="nb">抱えなくていい。</span></h1>
+      <p class="lead"><b>看護師</b>のしおんと、<b>からだケアとFP</b>のわこ。2人がオンラインで3ヶ月そばにいて、治療・からだ・お金をまるっと一緒に整理します。</p>
+      <div class="cta left">
+      <p class="cta-lead">まずは話を聞いてみるだけで、大丈夫。</p>
+      <a class="btn" href="https://line.me/R/oaMessage/@239qzzvw/?%E8%AA%AC%E6%98%8E%E4%BC%9A"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.6 1.6 4.9 4 6.3-.1 1-.6 2.400-1.300 3.300 1.900-.3 3.700-1.100 5-2.100.7.1 1.500.2 2.300.2 5.500 0 10-3.400 10-7.700S17.500 3 12 3Z" fill="currentColor"/></svg>LINEで無料説明会に申し込む</a>
+      <p class="small">参加無料・Zoomで約1時間・カメラオンでお話しします。<br>「説明会」の文字を送信するだけ。</p>
+    </div>
+    </div>
+    <img src="sky.jpg" width="1310" height="1396" alt="空を見上げて深呼吸する女性と、そばで笑うレインボーの羊">
   </div>
+</section>
+<div class="strip"><ul>
+  <li><b>看護師 × FP</b>妊活を経験した看護師と、<span class="nb">FPの2人で伴走</span></li><li><b>全8回の面談</b>LINE相談つき</li><li><b>すべてオンライン</b>お顔を見て話します</li><li><b>日程は柔軟に</b>急な通院でも変更OK</li>
+</ul></div>
 
-  <section>
-    <div class="card prep">
-      <img src="sheep.svg" alt="" style="width:120px;margin:0 auto">
-      <p class="mincho">くわしいご案内を、いま準備しています。</p>
-      <p class="small">内容や料金がととのったら、公式LINEでお知らせします。<br>先に話を聞いてみたい方は、個別説明会へどうぞ。</p>
+<section>
+  <div class="wrap">
+    <h2>いまのあなたに、<span class="nb">近いのはどれですか。</span></h2>
+    <p class="intro">選ぶと、説明会でお話しできることが見られます。</p>
+    <div class="pick" id="pick" hidden>
+      <button type="button" aria-pressed="false" data-s="s1">妊活や通院を、<br>始めたばかり</button>
+      <button type="button" aria-pressed="true" data-s="s2">いま、治療を<br>続けている</button>
+      <button type="button" aria-pressed="false" data-s="s3">お休みや、やめどきを<br>考えている</button>
     </div>
-  </section>
+    <div class="sit" id="s1"><h3>始めたばかりの、あなたへ</h3>
+      <div><h4>こんな気持ち、ありませんか</h4><ul class="say"><li>何から始めたらいいのか、わからない</li><li>結局、いくらかかるんだろう</li><li>今の保険のままで、大丈夫かな</li></ul></div>
+      <div><h4>説明会でお話しできること</h4><ul class="tick"><li>3ヶ月で、どんな順番で整えていくか</li><li>早めに確かめておきたい、保険と家計のこと</li><li>毎日の中でできる、からだのケアのこと</li></ul></div></div>
+    <div class="sit on" id="s2"><h3>治療を続けている、あなたへ</h3>
+      <div><h4>こんな気持ち、ありませんか</h4><ul class="say"><li>診察では「はい」と言ったけれど、家で迷っている</li><li>結果に一喜一憂して、少し疲れた</li><li>治療費が、どこまでかかるのか心配</li></ul></div>
+      <div><h4>説明会でお話しできること</h4><ul class="tick"><li>先生に聞きたいことを、どう整理していくか</li><li>回数・期間・費用の「見直しのめやす」の作り方</li><li>結果を聞いた日に、話せる場所のこと</li></ul></div></div>
+    <div class="sit" id="s3"><h3>お休みや、やめどきを考えている、あなたへ</h3>
+      <div><h4>こんな気持ち、ありませんか</h4><ul class="say"><li>少し休みたい。でも、休むのがこわい</li><li>いつまで続ければいいのか、わからない</li><li>パートナーと、考えがすれ違う</li></ul></div>
+      <div><h4>説明会でお話しできること</h4><ul class="tick"><li>急いで決めずに、気持ちを整理する進め方</li><li>2人で話すための、きっかけの作り方</li><li>これからの暮らしと、お金のこと</li></ul></div></div>
+    <div class="cta ">
+      <p class="cta-lead">うまく言葉にならなくても、そのままで大丈夫です。</p>
+      <a class="btn" href="https://line.me/R/oaMessage/@239qzzvw/?%E8%AA%AC%E6%98%8E%E4%BC%9A"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.6 1.6 4.9 4 6.3-.1 1-.6 2.400-1.300 3.300 1.900-.3 3.700-1.100 5-2.100.7.1 1.500.2 2.300.2 5.500 0 10-3.400 10-7.700S17.500 3 12 3Z" fill="currentColor"/></svg>LINEで無料説明会に申し込む</a>
+      <p class="small">参加無料。「説明会」の文字を送信するだけ。</p>
+    </div>
+  </div>
+</section>
 
-  <section>
-    <span class="eyebrow">WHAT WE DO</span>
-    <h2>3ヶ月で一緒にすること（予定）</h2>
-    <div class="card" style="padding:4px 20px">
-      <div class="pillar"><div class="n">1</div><div><h3>妊活ロードマップづくり</h3><p>「どこまで治療をする？」「どんな選択をしていきたい？」を一緒に整理して、あなたたちだけの道すじを描きます。</p></div></div>
-      <div class="pillar"><div class="n">2</div><div><h3>診察前後の伴走</h3><p>先生に聞きたいことの整理や、結果を聞いたあとの気持ちの受け止めを、オンラインで一緒に。</p></div></div>
-      <div class="pillar"><div class="n">3</div><div><h3>お金の見通し</h3><p>今の家計から、妊活・出産・子育てまでを見すえた、無理のないお金の計画を一緒に考えます。</p></div></div>
-      <div class="pillar"><div class="n">4</div><div><h3>からだのセルフケア</h3><p>姿勢やバランス、バストケアなど、自分のからだをいたわる習慣づくりをオンラインでお伝えします。</p></div></div>
+<section class="why">
+  <div class="wrap">
+    <div>
+      <h2>こんなにしんどいのは、<span class="nb">あなたのせいでは</span><span class="nb">ありません。</span></h2>
+      <p style="margin-top:20px">治療のことは病院で。お金のことは、また別の窓口で。からだのことは、自分で調べて。気持ちのことは、どこに話せばいいのかわからない。</p>
+      <p>相談する場所がばらばらだから、つなげて考える役目が、ぜんぶあなたひとりにかかってしまいます。</p>
+      <p class="min" style="font-size:21px;line-height:1.7">だから、まるっと。は、ひとつの場所で一緒に考えます。</p>
     </div>
-    <p class="small" style="margin-top:10px">※内容は変わる可能性があります。治療や薬の判断は、通院中の医療機関でご確認ください。</p>
-  </section>
+    <div class="diff">
+      <div><h3>ばらばらに相談すると</h3><ul class="dash"><li>診察の時間だけでは、聞ききれない</li><li>お金のことは、治療の事情から説明</li><li>からだの情報は、多すぎて選べない</li><li>気持ちは、心配をかけそうで言えない</li></ul></div>
+      <div class="ours"><h3>まるっと。なら</h3><ul class="tick"><li>診察の前に、聞きたいことを整理できる</li><li>治療の予定を知ったうえで、お金を考える</li><li>自分に合うケアを、一緒に選べる</li><li>気持ちは、LINEにそのまま送れる</li></ul></div>
+    </div>
+  </div>
+</section>
 
-  <section>
-    <span class="eyebrow">WITH US</span>
-    <h2>伴走するのは、この2人です</h2>
-    <div class="grid2">
-      <div class="soft"><img src="av_shion.svg" alt="" style="width:72px;margin-bottom:8px"><span class="num">NURSE</span><h3>しおん</h3><p class="small">看護師。診察前後の相談・治療のサポート</p></div>
-      <div class="soft"><img src="av_wako.svg" alt="" style="width:72px;margin-bottom:8px"><span class="num">BODY CARE &amp; FP</span><h3>わこ</h3><p class="small">からだケア・FP（お金の見通しづくり）</p></div>
+<section>
+  <div class="wrap">
+    <h2>治療・からだ・お金を、<span class="nb">2人の専門家と整理する</span><span class="nb">3ヶ月です。</span></h2>
+    <div class="three">
+      <div><div><h3>治療の道のり</h3><p class="who">看護師のしおんと</p></div><p>先生に聞きたいことを、診察の前に一緒に整理。結果を聞いたあとの気持ちも、ひとりで抱えたまま帰らなくていいように。</p><p class="keep"><b>妊活ロードマップ</b>迷ったときに戻れる、あなたの地図</p></div>
+      <div><div><h3>からだ</h3><p class="who">からだケアのわこと</p></div><p>姿勢やバランス、バストの状態をチェック。たくさんの情報の中から、自分に合って続けられるケアを選びます。</p><p class="keep"><b>わたしのからだケアメニュー</b>その日の自分に合わせて選べる一覧</p></div>
+      <div><div><h3>お金</h3><p class="who">FPのわこと</p></div><p>家計と今の保険を確認し、給付金の請求漏れがないかもチェック。「いくらまで」「いつ見直す」を、2人で話せるようにします。</p><p class="keep"><b>お金の見通し</b>妊活から、その先の暮らしまで</p></div>
     </div>
-    <a class="btn ghost" href="about.html" style="margin-top:14px">まるっと。の思いと2人のこと</a>
-  </section>
+    <h3 class="min" style="font-size:24px;margin-top:56px">3ヶ月で、目指すところ</h3>
+    <div class="ba" style="margin-top:18px">
+      <div class="now"><h3>いま</h3><ul><li>いつまで続ければいいのか、不安</li><li>先生に何を聞けばいいか、迷う</li><li>治療費がどこまでかかるか、心配</li><li>からだに何をすればいいか、わからない</li><li>結果のたびに、ひとりで受け止めている</li></ul></div>
+      <div class="then"><h3>3ヶ月後</h3><ul><li>自分たちの目標と、見直す時期がある</li><li>聞きたいことを整理して、診察に行ける</li><li>家計に合った予算と、見通しがある</li><li>自分に合うセルフケアを、続けられる</li><li>気持ちを話せる場所がある</li></ul></div>
+    </div>
+    <p class="small" style="margin-top:12px">一緒に目指す姿です。感じ方や進み方には個人差があります。</p>
+    <div class="cta ">
+      <p class="cta-lead">自分の場合はどうなるのか、聞いてみませんか。</p>
+      <a class="btn" href="https://line.me/R/oaMessage/@239qzzvw/?%E8%AA%AC%E6%98%8E%E4%BC%9A"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.6 1.6 4.9 4 6.3-.1 1-.6 2.400-1.300 3.300 1.900-.3 3.700-1.100 5-2.100.7.1 1.500.2 2.300.2 5.500 0 10-3.400 10-7.700S17.500 3 12 3Z" fill="currentColor"/></svg>LINEで無料説明会に申し込む</a>
+      <p class="small">参加無料。「説明会」の文字を送信するだけ。</p>
+    </div>
+  </div>
+</section>
 
-  <section id="setsumeikai">
-    <div class="sage">
-      <span class="eyebrow" style="color:var(--sage-d)">INFORMATION SESSION</span>
-      <h2>個別説明会</h2>
-      <p style="font-size:14px">プログラムで何をするのか、自分に合いそうかを、ゆっくりお話しする時間です。聞いてみるだけでも大丈夫です。</p>
-      <dl class="meta"><dt>場所</dt><dd>Zoom（オンライン）</dd><dt>時間</dt><dd>約1時間</dd><dt>担当</dt><dd>わこ・しおん</dd></dl>
-      <h3 style="font-size:14px">お申し込みの流れ</h3>
-      <ol class="steps">
-        <li>下のボタンから、公式LINEで「説明会」と送る</li>
-        <li>ご希望の日時をLINEで教えてください</li>
-        <li>日程が決まったら、ZoomのURLをお送りします</li>
-      </ol>
-      <a class="btn" href="https://line.me/R/oaMessage/@239qzzvw/?%E8%AA%AC%E6%98%8E%E4%BC%9A">LINEで説明会を申し込む</a>
+<section class="flow">
+  <div class="wrap">
+    <h2>実際に使っているものを、<span class="nb">少しだけお見せします。</span></h2>
+    <div class="real">
+      <figure class="first"><img src="sheet.jpg" width="900" height="1277" loading="lazy" alt="妊活ロードマップのシート。今の状態、いちばん負担に感じていること、次の診察で確認したいことを書く欄がある"><figcaption><b>妊活ロードマップのシート</b>「次の診察で確認したいこと」まで、面談で話しながら一緒に書いていきます。</figcaption></figure>
+      <div class="second">
+        <figure><img src="book.jpg" width="1200" height="849" loading="lazy" alt="わたしのからだの教科書のページ。鏡、壁、仰向けの3つの方法で姿勢をチェックする"><figcaption><b>わたしのからだの教科書</b>できていないところを探すためではなく、今のからだのクセに気づくための一冊です。</figcaption></figure>
+      </div>
     </div>
-  </section>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>そばにいるのは、この2人です。</h2>
+    <div class="people">
+      <div class="person"><img src="shion.webp" width="160" height="160" alt="しおんの似顔絵" loading="lazy"><div><p class="r p s">看護師</p><h3>しおん</h3><p>自分も妊活を経験し、気持ちのゆれや、ひとりで抱えるしんどさを知っています。医療の知識と自分の経験をもとに、診察前後の相談を担当します。</p></div></div>
+      <div class="person"><img src="wako.webp" width="160" height="160" alt="わこの似顔絵" loading="lazy"><div><p class="r p w">からだケア・FP</p><h3>わこ</h3><p>産前産後ケアサロンを約15年運営し、妊婦さんや産後のママに関わって約18年。「お金で困ってほしくない」という思いで、家計のことも一緒に考えます。</p></div></div>
+    </div>
+    <div class="story">
+      <h3>はじまりは、毎日のLINEでした。</h3>
+      <p>がんばったこと、ほめたいこと、不安なこと。なんでも送ってもらって、そのひとつひとつに「まる」をつけて返していく。それだけで、気持ちがふっと軽くなる日がありました。</p>
+      <p>学校の保健室の先生には、なぜか何でも話せました。まるっと。も、ふらっと寄れて、何でも話せる保健室でありたいと思っています。</p>
+    </div>
+    <div class="cta ">
+      <p class="cta-lead">まずは、2人と話してみてください。</p>
+      <a class="btn" href="https://line.me/R/oaMessage/@239qzzvw/?%E8%AA%AC%E6%98%8E%E4%BC%9A"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.6 1.6 4.9 4 6.3-.1 1-.6 2.400-1.300 3.300 1.900-.3 3.700-1.100 5-2.100.7.1 1.500.2 2.300.2 5.500 0 10-3.400 10-7.700S17.500 3 12 3Z" fill="currentColor"/></svg>LINEで無料説明会に申し込む</a>
+      <p class="small">参加無料。「説明会」の文字を送信するだけ。</p>
+    </div>
+  </div>
+</section>
+
+<section class="flow" id="flow">
+  <div class="wrap">
+    <h2>知る、整える、選べる。<span class="nb">3ヶ月の流れ</span></h2>
+    <p class="intro">定期面談は全8回。はじめの1ヶ月はしっかり、そのあとは少しずつ、自分のペースに。</p>
+    <div class="months" style="margin-top:32px">
+      <div class="month"><header><p>1ヶ月目</p><h3>知る</h3><p class="small">地図をつくる</p></header><p class="gist">面談4回と動画チェック。約3日後に届くロードマップで、今の自分の位置が見えてきます。</p><details><summary>面談の中身を見る</summary><ul class="ses"><li><p class="n">① キックオフ面談</p><p class="t"><span>1週目・90分</span><span><span class="p s">しおん</span>＋<span class="p w">わこ</span></span></p><p class="d">大切にしたいこと、治療の現在地、区切りと目標、予算感。パートナーの同席も歓迎です。</p></li><li><p class="n">② からだ面談</p><p class="t"><span>2週目・60分</span><span><span class="p w">わこ</span></span></p><p class="d">バランスとバストの状態をチェックして、セルフケアをお伝えします。</p></li><li><p class="n">③ お金面談</p><p class="t"><span>3週目・60分</span><span><span class="p w">わこ</span></span></p><p class="d">家計の今、妊活費用の見通し、入っている保険の確認。</p></li><li><p class="n">セルフケアの動画チェック</p><p class="t"><span>4週目・LINE</span><span><span class="p w">わこ</span></span></p><p class="d">動画を送るだけ。文字や音声でお返事します。</p></li><li><p class="n">④ 1ヶ月のふりかえり</p><p class="t"><span>4〜5週目・30分</span><span><span class="p s">しおん</span></span></p><p class="d">最初の1ヶ月を、一緒にふりかえります。</p></li></ul></details></div>
+      <div class="month"><header><p>2ヶ月目</p><h3>整える</h3><p class="small">自分に合う形に</p></header><p class="gist">面談2回。やってみて合わなかったところを、治療の進み具合に合わせて変えていきます。</p><details><summary>面談の中身を見る</summary><ul class="ses"><li><p class="n">⑤ からだとお金の面談</p><p class="t"><span>6週目・45分</span><span><span class="p w">わこ</span></span></p><p class="d">からだの変化をチェック。助成や保険のことも入れて、お金のプランをご提案します。</p></li><li><p class="n">⑥ ロードマップの見直し</p><p class="t"><span>8週目・30分</span><span><span class="p s">しおん</span></span></p><p class="d">治療の進み具合に合わせて、目標を調整します。</p></li></ul></details></div>
+      <div class="month"><header><p>3ヶ月目</p><h3>選べる</h3><p class="small">続けられる私へ</p></header><p class="gist">面談2回。3ヶ月が終わったあとも、自分で選んで続けられる形にまとめます。</p><details><summary>面談の中身を見る</summary><ul class="ses"><li><p class="n">⑦ からだとお金の面談</p><p class="t"><span>10週目・45分</span><span><span class="p w">わこ</span></span></p><p class="d">ステップアップや出産、育児まで見すえたお金の見直しと、続けられるセルフケア。</p></li><li><p class="n">⑧ 最終面談</p><p class="t"><span>12週目・60分</span><span><span class="p s">しおん</span>＋<span class="p w">わこ</span></span></p><p class="d">3ヶ月のふりかえりと、これからの選び方。</p></li></ul></details></div>
+    </div>
+    <div class="between" style="margin-top:72px">
+      <div>
+        <h2>面談のない日も、<span class="nb">ひとりにしません。</span></h2>
+        <img class="pic" src="tea.jpg" width="1600" height="642" alt="ブランケットにくるまり、温かい飲みものを手にほっとする女性と、眠る羊" loading="lazy">
+      </div>
+      <dl class="plain">
+        <dt>診察前後のスポット相談</dt><dd>しおんが20分、3回まで。「明日の診察、何を聞こう」というときに。</dd>
+        <dt>LINE相談</dt><dd>期間中は、24時間いつでも送って大丈夫。すぐにお返事できない日もありますが、ためこまずに送ってください。</dd>
+        <dt>今日の自分にまる</dt><dd>うれしかったことも、しんどかったことも、そのままつぶやける場所です。</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>「続けられるかな」という、<span class="nb">不安にも。</span></h2>
+    <div class="pace" style="margin-top:32px">
+      <div><h3 class="min" style="font-size:23px">日程は、治療に合わせて。</h3><p>通院日は直前に決まるし、判定日の前後は気持ちもゆれるもの。だから、日にちを固定せずに進めます。</p></div>
+      <ul class="tick"><li>急な通院が入ったら、日程変更OK</li><li>平日の夜、土日の午前も選べます</li><li>判定日の前後は、気持ちを大切にした日程に</li></ul>
+    </div>
+    <div class="either" style="margin-top:24px">
+      <div><h3>妊娠がわかったら</h3><p>手続きのカレンダー、もらえるお金、産休・育休中の家計、赤ちゃんの保険のことへ。</p></div>
+      <div><h3>お休み・卒業するなら</h3><p>かかった費用の整理、これからの暮らしのプラン、保険の見直しへ。</p></div>
+    </div>
+    <p style="margin-top:16px">続ける、休む、終える。どの道になっても、その先の暮らしまで一緒に考えます。</p>
+    <div class="cta ">
+      <p class="cta-lead">いまの予定のままで、大丈夫か聞いてみませんか。</p>
+      <a class="btn" href="https://line.me/R/oaMessage/@239qzzvw/?%E8%AA%AC%E6%98%8E%E4%BC%9A"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.6 1.6 4.9 4 6.3-.1 1-.6 2.400-1.300 3.300 1.900-.3 3.700-1.100 5-2.100.7.1 1.500.2 2.300.2 5.500 0 10-3.400 10-7.700S17.500 3 12 3Z" fill="currentColor"/></svg>LINEで無料説明会に申し込む</a>
+      <p class="small">参加無料。「説明会」の文字を送信するだけ。</p>
+    </div>
+  </div>
+</section>
+
+<section class="flow">
+  <div class="wrap">
+    <h2>先に、正直にお伝えします。</h2>
+    <div class="fit">
+      <div><h3>こんな方に、合うと思います</h3><ul class="tick"><li>話しながら、気持ちと情報を整理したい</li><li>治療もお金も、まとめて相談したい</li><li>自分たちで納得して、選んでいきたい</li></ul></div>
+      <div><h3>こんな方には、合わないかもしれません</h3><ul class="dash"><li>治療やお薬を、代わりに決めてほしい</li><li>「必ず授かる方法」を探している</li><li>対面での施術を受けたい</li><li>顔を出さずに相談したい</li></ul></div>
+    </div>
+    <p class="small" style="margin-top:18px">このプログラムは、妊娠を保証するものではありません。診断や、治療・お薬の判断は、主治医の先生とご相談ください。</p>
+  </div>
+</section>
+
+<section class="price" id="price">
+  <div class="wrap">
+    <div>
+      <h2>3ヶ月集中サポート</h2>
+      <p class="yen">99,000<small>円（税込）</small></p>
+      <p style="margin-top:14px">3ヶ月分すべて込みの金額です。説明会は無料で、参加しても申し込む必要はありません。話を聞いてから、ゆっくり決めてください。</p>
+    </div>
+    <div class="in"><ul class="tick" style="list-style:none">
+      <li>定期面談 全8回（合計で約7時間）</li><li>妊活ロードマップの作成と見直し</li><li>からだのチェックとセルフケア、動画チェック</li><li>家計と保険の確認、お金の見通しづくり</li><li>診察前後のスポット相談（20分×3回まで）</li><li>期間中のLINE相談</li>
+    </ul></div>
+  </div>
+</section>
+
+<section class="join" id="setsumeikai">
+  <div class="wrap">
+    <div class="top">
+      <div style="padding-bottom:28px">
+        <h2>いきなり決めなくて大丈夫。<span class="nb">まずは、無料の個別説明会へ。</span></h2>
+        <p class="intro">プログラムの説明より先に、まずはあなたのお話を聞く時間です。1組ずつ、しおんとわこがお話しします。</p>
+      </div>
+      <img class="duo" src="duo.webp" width="918" height="598" alt="手をふるしおんと、ノートを持つわこのイラスト" loading="lazy">
+    </div>
+    <div class="panel">
+      <div>
+        <h3>参加無料、Zoomで約1時間。こんな時間です</h3>
+        <ul class="hour">
+          <li><b>お話を聞かせてください</b>治療のこと、気になっていること。話したくないことは、話さなくて大丈夫です。</li>
+          <li><b>3ヶ月でできることをお話しします</b>あなたの場合はどう進めるのか、料金や日程も。</li>
+          <li><b>質問の時間</b>小さなことでも、何でもどうぞ。</li>
+        </ul>
+        <div class="worry"><b>お顔を見て、お話ししたいから。</b>説明会は、カメラをオンにしてご参加ください。わたしたちも顔を出してお話しします。特別な準備はいりません。おひとりでも、パートナーと一緒でも大丈夫です。</div>
+      </div>
+      <div class="chat">
+        <p class="cap">申し込みのやりとり（イメージ）</p>
+        <p class="bub me">説明会</p>
+        <p class="bub">ありがとうございます。ご希望の日時を教えてください。</p>
+        <p class="bub me">土曜の午前が希望です</p>
+        <p class="bub">日程が決まりました。当日のZoomのURLをお送りしますね。</p>
+      </div>
+    </div>
+    <div class="cta ">
+      <p class="cta-lead">ひとことだけ、送ってみませんか。</p>
+      <a class="btn" href="https://line.me/R/oaMessage/@239qzzvw/?%E8%AA%AC%E6%98%8E%E4%BC%9A"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.6 1.6 4.9 4 6.3-.1 1-.6 2.400-1.300 3.300 1.900-.3 3.700-1.100 5-2.100.7.1 1.500.2 2.300.2 5.500 0 10-3.400 10-7.700S17.500 3 12 3Z" fill="currentColor"/></svg>LINEで無料説明会に申し込む</a>
+      <p class="small">ボタンを押すと、LINEに「説明会」と入力された画面がひらきます。そのまま送信すれば大丈夫です。</p>
+    </div>
+    <div class="pcqr"><img src="line-qr.png" width="330" height="330" alt="公式LINE「まるっと。保健室」のQRコード"><p class="small">パソコンの方は、スマホでQRコードを<br>読み取って友だち追加し、<br>「説明会」と送ってください。</p></div>
+    <p class="small" style="text-align:center;margin-top:14px">ひらけないときは、LINEのID検索で</p>
+    <div class="copy-row"><b>@239qzzvw</b><button class="copybtn" type="button" id="copy">IDをコピー</button></div>
+    <p class="small" role="status" id="copied" style="text-align:center"></p>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="wrap narrow">
+    <h2>申し込む前に、<span class="nb">気になること</span></h2>
+    <div class="list">
+      <details open><summary>説明会に出たら、申し込まないといけませんか？</summary><p>いいえ。聞いてみるだけでも大丈夫です。「今は決めない」も、大切な選択だと思っています。</p></details>
+      <details><summary>説明会に、お金はかかりますか？</summary><p>かかりません。説明会は無料です。料金がかかるのは、説明会のあとにご自身で3ヶ月プログラム（99,000円・税込）を申し込まれた場合だけです。</p></details>
+      <details><summary>申し込んだあと、どうなりますか？</summary><p>LINEでご希望の日時をうかがい、日程が決まったらZoomのURLをお送りします。やりとりはLINEでできます。</p></details>
+      <details><summary>何を相談したいのか、自分でもわかりません。</summary><p>そのままで大丈夫です。話しながら、一緒に整理していきます。</p></details>
+      <details><summary>まだ通院していなくても、参加できますか？</summary><p>はい。妊活を始めたばかりの方も、治療中の方も、お休み中の方も参加できます。</p></details>
+      <details><summary>顔出しは必要ですか？</summary><p>はい。説明会も3ヶ月プログラムの面談も、カメラをオンにしてご参加いただいています。表情も見ながら、しっかりお話ししたいからです。服装やお化粧は、普段のままで大丈夫です。</p></details>
+      <details><summary>パートナーが乗り気ではありません。</summary><p>おひとりで大丈夫です。同席は、できるときだけで。プログラムでは、キックオフ面談とお金の面談の同席を歓迎しています。</p></details>
+      <details><summary>採卵や移植の予定が読めません。</summary><p>急な通院が入ったら、面談の日程を変更できます。判定日の前後も、気持ちの様子に合わせて決めていきます。</p></details>
+      <details><summary>病院での治療に、口を出されませんか？</summary><p>診断や、治療・お薬の判断は、主治医の先生と決めていただきます。わたしたちは、先生に聞きたいことの整理と、説明のふりかえりをお手伝いします。</p></details>
+      <details><summary>3ヶ月が終わったら、どうなりますか？</summary><p>そこで終わりにしても大丈夫です。続けたい方には、月額のサポートもあります。くわしくは説明会でお伝えします。</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="last">
+  <div class="wrap narrow">
+    <img src="sheep-smile.webp" width="704" height="640" alt="" loading="lazy">
+    <h2><span class="nb">ここまで読んだ自分に、</span><span class="nb">まず、まるを。</span></h2>
+    <p class="intro">気になることがある。それだけで、話しに来る理由になります。</p>
+    <div class="cta ">
+      <p class="cta-lead">どんなときも、自分にまるを。</p>
+      <a class="btn" href="https://line.me/R/oaMessage/@239qzzvw/?%E8%AA%AC%E6%98%8E%E4%BC%9A"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.6 1.6 4.9 4 6.3-.1 1-.6 2.400-1.300 3.300 1.900-.3 3.700-1.100 5-2.100.7.1 1.500.2 2.300.2 5.500 0 10-3.400 10-7.700S17.500 3 12 3Z" fill="currentColor"/></svg>LINEで無料説明会に申し込む</a>
+      <p class="small">参加無料。「説明会」の文字を送信するだけ。</p>
+    </div>
+  </div>
+</section>
 </main>
-
-<nav class="foot wrap">
-  <div class="links">
-    <a href="program.html">3ヶ月プログラム</a><a href="about.html">まるっと。の思い</a>
-    <a href="bookshelf.html">まるっと。の本棚</a><a href="https://line.me/R/ti/p/@239qzzvw">公式LINEにもどる</a>
+<footer>
+  <div class="wrap">
+    <p class="small">このプログラムは、妊娠を保証するものではありません。診断や、治療・お薬の判断は、主治医の先生とご相談ください。</p>
+    <p class="small" style="margin-top:10px">まるっと。保健室　公式LINE @239qzzvw</p>
   </div>
-  <p>どんなときも、自分にまるを。</p>
-</nav>
+</footer>
+<div class="bar" id="bar"><p>参加無料・聞いてみるだけでも大丈夫</p><a class="btn" href="https://line.me/R/oaMessage/@239qzzvw/?%E8%AA%AC%E6%98%8E%E4%BC%9A">LINEで無料説明会に申し込む</a></div>
+<script>
+{
+  const bar=document.getElementById('bar'),hide=new Set(),els=[...document.querySelectorAll('.cta')];
+  if('IntersectionObserver' in window){
+    const io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?hide.add(e.target):hide.delete(e.target));bar.classList.toggle('on',hide.size===0)});
+    els.forEach(e=>io.observe(e));
+  }
+  document.documentElement.classList.add('js');
+  const pick=document.getElementById('pick');pick.hidden=false;
+  pick.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+    pick.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+    document.querySelectorAll('.sit').forEach(x=>x.classList.toggle('on',x.id===b.dataset.s))});
+  const out=document.getElementById('copied');
+  document.getElementById('copy').addEventListener('click',async()=>{
+    try{await navigator.clipboard.writeText('@239qzzvw');out.textContent='コピーしました'}
+    catch{out.textContent='コピーできませんでした。IDを長押しして選んでください'}
+  });
+}
+</script>
 </body>
 </html>
